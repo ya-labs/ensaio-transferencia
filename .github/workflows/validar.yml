@@ -1,0 +1,7 @@
+name: validar
+on: [push, pull_request]
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
